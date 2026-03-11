@@ -1,0 +1,5 @@
+name               = "sidh-farm-house"
+compatibility_date = "2024-01-01"
+# Cloudflare Pages: Framework: None, Build command: empty, Output: empty
+# CLI: wrangler pages deploy . --project-name sidh-farm-house
+# Webhook: wrangler pages secret put BOOKING_WEBHOOK_URL
